@@ -1,4 +1,4 @@
-# AI Engineer Journey
+# AI Engineering Journey
 
 My Python and AI study repository, as preparation for a postgraduate program in AI Engineering (starting March 2027).
 
@@ -7,7 +7,7 @@ I come from front-end development (JavaScript/TypeScript, React and React Native
 ## Structure
 
 ```
-ai-engineer-journey/
+ai-engineering-journey/
 ├── exercises/       # Python exercises, one per file
 ├── notebooks/       # Jupyter notebooks (LLM APIs and experiments)
 └── pyproject.toml   # dependencies (managed with uv)
@@ -37,10 +37,10 @@ uv sync                                    # create the .venv and install depend
 uv run exercises/ex01_word_frequency.py    # run an exercise
 ```
 
-The notebooks call the Gemini API. Create a `.env` file in the project root (it is listed in `.gitignore` and never committed):
+The notebooks call the Gemini API. Copy the example file and add your own key (`.env` is listed in `.gitignore` and never committed):
 
-```
-GEMINI_API_KEY=your_google_ai_studio_key
+```bash
+cp .env.example .env
 ```
 
 ## Stack
