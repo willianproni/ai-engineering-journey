@@ -1,0 +1,21 @@
+[project]
+name = "ai-engineer-journey"
+version = "0.1.0"
+description = "My journey from front-end developer to AI Engineer"
+readme = "README.md"
+authors = [
+    { name = "willianproni", email = "pronifwillian@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai>=3.9.0",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
+
+[tool.uv]
+package = false

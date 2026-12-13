@@ -1,0 +1,25 @@
+# Secrets (API keys): never commit
+.env
+
+# Personal study notes
+PROGRESSO.md
+
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment
+.venv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tools
+.ruff_cache/
+
+# macOS
+.DS_Store
