@@ -21,6 +21,7 @@ ai-engineering-journey/
 | 3 | [`ex03_comprehensions.py`](exercises/ex03_comprehensions.py) | List and dict comprehensions |
 | 4 | [`ex04_split_the_bill.py`](exercises/ex04_split_the_bill.py) | `input`, type conversion, f-strings, `if/elif/else`, `round` |
 | 5 | [`ex05_terminal_chat_with_memory.py`](exercises/ex05_terminal_chat_with_memory.py) | Gemini API chat with memory: `while True`, lists of dicts, sliding window with negative slicing |
+| 6 | [`ex06_email_triage.py`](exercises/ex06_email_triage.py) | Email triage with Gemini: functions, prompt templates, `temperature`/`max_output_tokens`, validating LLM output, `Counter` |
 
 ## Getting started
 
