@@ -3,6 +3,8 @@
 
 # Personal study notes
 PROGRESSO.md
+data/
+notebooks/
 
 # Python
 __pycache__/
