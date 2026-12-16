@@ -1,3 +1,15 @@
+"""
+Exercise 07: LLM answers to CSV
+
+Goal:
+    Save a list of questions to a text file, read them back, answer each one
+    with Gemini and store the results in a CSV file loaded with pandas.
+
+Known limitations:
+    - One API call per question (Free Tier: 15 requests per minute).
+    - Factual answers may vary between runs or be hallucinated.
+"""
+
 import csv
 from pathlib import Path
 
